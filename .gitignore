@@ -100,4 +100,4 @@ movie.py
 tv.py
 jackgram_db/
 *.log
-.agent/
+.agent/config.env
